@@ -1,0 +1,13 @@
+# robots.txt — (주)아비오 통합 웹사이트
+# 배포 전 아래 Sitemap 주소의 자리표시자를 실제 도메인으로 바꿔 주세요.
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://beakmir13.github.io/avio-web/sitemap.xml
